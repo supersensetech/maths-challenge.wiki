@@ -1,0 +1,3 @@
+Supersense Technologies is a Cambridge-based startup developing privacy-preserving sensing technology to help people live independently for longer. Our mission is to use technology and data responsibly to support independent living, improve wellbeing, and empower carers.
+
+Through this project, we’re opening up our data to help the next generation of scientists, engineers, and mathematicians explore real-world problems and see how maths can make a difference.
