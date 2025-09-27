@@ -1,14 +1,30 @@
-Before you begin, make sure you’ve downloaded the sample week of data. This smaller dataset lets you experiment with basic analysis before exploring the full version.
+## Step 1: Download the data
+To begin, we’ve shared a sample week of data so you can explore before moving on to the full dataset.
+🔗 [Download sample week of data (.xlsx)]() (need to update with link)
 
-You can work in Excel, Python, or your preferred language. Choose whichever tool makes you most confident, the focus is on how you think about the data, not which software you use.
+## Step 2: Open the file 
+You can open the data in Excel, Python, or another language you prefer.
 
-Start by opening the file and asking simple questions:
+In Excel, you can use built-in functions like `=AVERAGE()`, `=MEDIAN()`, `=MODE()`, and `=STDEV()` to calculate key statistics.
+
+In Python, you can use libraries like pandas to load and analyse the data:
+
+```import pandas as pd
+df = pd.read_excel("sample_week.xlsx")
+df.describe()```
+
+## Step 3: Explore the basics
+Start by getting to know the data:
 * What is the mean level of activity across the week?
 * What are the median and mode?
-* How much does it vary — what is the range or standard deviation?
+* How much does activity vary — what is the range or standard deviation?
 
-Once you’ve built a picture of overall activity, look at how it changes across the day. Calculate the average activity for each hour, then plot a simple line graph to show how the Arcade’s busyness rises and falls.
+Then look at how activity changes through time.
+What does a **typical day** look like? When are the busiest and quietest hours? Try calculating the average activity for each hour and plotting it on a chart to show the rhythm of a day.
 
-Finally, describe what you see. When is it busiest? When is it quietest? Do weekdays and weekends look different?
+As you work, watch for gaps, zeros, or unusual spikes — what might they represent, and how will you handle them?
 
-This warm-up will help you practise cleaning data, calculating basic statistics, and interpreting time-based patterns — all skills you’ll need when you move on to the full dataset.
+Finish by summarising what you’ve found. What do you notice about daily rhythms? Do weekends look different from weekdays?
+
+This short exercise will help you practise cleaning data, calculating basic statistics, and turning numbers into insight, preparing you for the full dataset.
+
