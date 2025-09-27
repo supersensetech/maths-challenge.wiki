@@ -9,9 +9,11 @@ In Excel, you can use built-in functions like `=AVERAGE()`, `=MEDIAN()`, `=MODE(
 
 In Python, you can use libraries like pandas to load and analyse the data:
 
-```import pandas as pd
+```
+import pandas as pd
 df = pd.read_excel("sample_week.xlsx")
-df.describe()```
+df.describe() 
+```
 
 ## Step 3: Explore the basics
 Start by getting to know the data:
