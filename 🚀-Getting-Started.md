@@ -1,3 +1,5 @@
+This page will help you take your first steps with the project.
+
 ## Step 1: Download the data
 To begin, we’ve shared a sample week of data so you can explore before moving on to the full dataset.
 🔗 [Download sample week of data (.xlsx)]() (need to update with link)
