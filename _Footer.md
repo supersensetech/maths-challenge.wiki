@@ -10,4 +10,4 @@ You may download, analyse, and share insights created from the data, provided th
 - **Credit Supersense Technologies Ltd** as the data source, and  
 - **Do not use the data or materials for commercial purposes** without prior written permission.  
 
-For partnership or commercial enquiries, please contact: [info@supersensetech.com](mailto:info@supersensetech.com)
+For partnership or commercial enquiries, please contact: [hello@supersensetech.com](mailto:info@supersensetech.com)
