@@ -3,7 +3,7 @@ This page will help you take your first steps with the project.
 ## Step 1: Download the data
 To begin, we’ve shared some sample weeks of data so you can explore before moving on to the full dataset.
 * 🔗 [Download sample of first week of data (.csv)](https://github.com/supersensetech/maths-challenge/blob/main/Data/power_per_hour_20250724_20250730_sum.csv)
-* 🔗 [Download sample of second week of data (.csv)]()
+* 🔗 [Download sample of second week of data (.csv)](https://github.com/supersensetech/maths-challenge/blob/main/Data/power_per_hour_20250731_20250806_sum.csv)
 
 ## Step 2: Open the file 
 You can open the data in Excel, Python, or another language you prefer.
