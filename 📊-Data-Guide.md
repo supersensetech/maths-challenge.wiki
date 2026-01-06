@@ -5,8 +5,10 @@ The radar in the Grand Arcade measures motion events, capturing when people move
 
 ## Structure
 The dataset is recorded at regular intervals (for example, every minute) and contains the following columns:
-* Timestamp – the date and time of the reading
-* Activity count – a measure of motion detected during that interval
+* Date – the date of the reading
+* Time - the hour of the reading, so for hourly data, 00:00:00 is the data for every time where the hour is 0 (from 00:00 to 00:59:59)
+* Power_linear – the sum of power received in linear units
+* Power_dB - the sum of the power received, expressed in decibels
 
 ## Coverage
 The data spans several months, collected continuously, with one row per time interval (e.g. every minute or five minutes). You may see some gaps, zeros, or spikes — these reflect natural variation, quiet periods, or occasional downtime.
