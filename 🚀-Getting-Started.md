@@ -14,8 +14,8 @@ In Python, you can use libraries like pandas to load and analyse the data:
 
 ```
 import pandas as pd
-df = pd.read_excel("sample_week.xlsx")
-df.describe() 
+df = pd.read_csv("power_per_hour_20250731_20250806_sum.csv")
+df.describe()
 ```
 
 ## Step 3: Explore the basics
